@@ -24,6 +24,11 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - 2026-12-03: Stockbit is EMPTY (total 0) — all Indonesian stocks sold and cash withdrawn (TMPO/DEWA final
   sale prices unknown; ask if a full-year stock P&L is needed). Portfolio snapshot 2026-12-03: no stocks, no RDN
   cash; crypto values carried from 24 Nov.
+  Final Stockbit withdrawal 878,000 on 2026-12-03 (taken because the December salary from Bu Nina/LGU had not
+  arrived). Since 3 Nov: Stockbit equity 2,479,223 → total withdrawn ≈2,461,000 (267.5K + 1,198K + 117.5K + 878K),
+  i.e. roughly break-even over that period (TMPO gains ≈ offset SINI's further fall). In the December statement this
+  878K will arrive via the user's BCA → tag `Investment`.
+- 2026-12-03: December salary NOT yet received (Nov came 3 Nov, Oct 6 Oct). Cash ≈ Mandiri ~735K (30 Nov) + 878K.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
   lodging 350,000 (DP 50K 22 Nov + 300K 23 Nov via Flip; Flip fees 720), fuel 400,000 (SPBU Purwakarta 23 Nov,
   SPBU Karawang 24 Nov), e-toll 450,000 (100K 23 Nov, 200K + 150K 24 Nov) = 1,200,000. Reimbursement list PDF +
