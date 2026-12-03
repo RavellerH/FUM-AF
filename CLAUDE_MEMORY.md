@@ -21,7 +21,9 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Nov 2026: Flip 860,325 (16 Nov) = villa dues paid from Maman's 1,000,000 (15 Nov) → both `Third-Party Transfer`; the
   ~139,675 left over is the user's (not counted as income — the rows can't be split). ShopeePay 350K (22 Nov) =
   shopping for the 40-day memorial → `Duka & Keluarga`. "MANDIRI LESTARI SENTOS…" = meals at rest area KM 97 (rule added).
-- 2026-11-24: user is exiting Indonesian stocks; only TMPO is left (and may turn negative).
+- 2026-12-03: Stockbit is EMPTY (total 0) — all Indonesian stocks sold and cash withdrawn (TMPO/DEWA final
+  sale prices unknown; ask if a full-year stock P&L is needed). Portfolio snapshot 2026-12-03: no stocks, no RDN
+  cash; crypto values carried from 24 Nov.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
   lodging 350,000 (DP 50K 22 Nov + 300K 23 Nov via Flip; Flip fees 720), fuel 400,000 (SPBU Purwakarta 23 Nov,
   SPBU Karawang 24 Nov), e-toll 450,000 (100K 23 Nov, 200K + 150K 24 Nov) = 1,200,000. Reimbursement list PDF +
@@ -184,6 +186,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Tech debt: `src/` hardcodes "Hyperliquid" labels (Investment, Analysis) — derive from portfolio data.
 
 ## Decision log (newest first, one line each)
+- 2026-12-03: Stockbit emptied; portfolio snapshot 2026-12-03 (stocks removed), 24 Nov snapshot moved to history.
 - 2026-12-03: Full November statement merged (carry-over by date+amount+description worked: 145/145 matched). Rule SSB SETIA BUDI → Food & Dining.
 - 2026-11-24: Nov answers applied (villa pass-through, memorial shopping, Stockbit withdrawals, KM 97 meals); 12 rows left Uncategorized.
 - 2026-11-24: Bogor reimbursement: 1M approved and received; unapproved 200K (e-toll 24 Nov) → Duka & Keluarga.
