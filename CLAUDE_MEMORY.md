@@ -163,13 +163,13 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 | 2026-08 | locked (2026-10-03) |
 | 2026-09 | reviewed 2026-10-03; lock once the open questions below are answered |
 | 2026-10 | 1–28 Oct imported and reviewed with the user on 2026-10-29 (4 tiny rows left: M.Amud Royal Jaya ×2, Midtrans 20K, 6A6V Pancawarna). When the full statement arrives, import it to a temp copy and carry categories over by matching date+amount+description — don't `--force` over reviewed rows |
-| 2026-11 | 1–24 Nov imported 2026-11-24 and merged with the carried 16 Oct class row (146 rows); 21 rows still Uncategorized (questions asked). When the full statement arrives, carry categories over by date+amount+description |
+| 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 13 small rows still Uncategorized. Lock once answered |
 
 ## Open questions (ask, then move the answer above and delete the line)
 - 2026-11-24: Bogor-trip reimbursement APPROVED ONLY 1,000,000 of 1,200,000 (rows debited 1,200,720 incl. Flip fees).
   Not itemised by the approver → the 24 Nov 12:59 e-toll top-up 200,000 moved to `Duka & Keluarga`; the other trip
   rows stay `Reimbursable` (1,000,720; the 720 Flip fees will stay as a tiny unmatched gap). The 1M was RECEIVED after
-  24 Nov — when the next statement is imported, tag that incoming transfer `Reimbursement`.
+  24 Nov — RESOLVED 2026-12-03: Aulia's 1,000,000 on 25 Nov tagged `Reimbursement`.
 - URGENT (survival plan):
   salary amount and expected date; will Bu Nina keep sending 6M/month; other money (BCA, cash,
   ShopeePay/GoPay); big bills due Oct–Dec (rent — Apr 25M was recorded as titipan, who pays and
@@ -184,6 +184,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Tech debt: `src/` hardcodes "Hyperliquid" labels (Investment, Analysis) — derive from portfolio data.
 
 ## Decision log (newest first, one line each)
+- 2026-12-03: Full November statement merged (carry-over by date+amount+description worked: 145/145 matched). Rule SSB SETIA BUDI → Food & Dining.
 - 2026-11-24: Nov answers applied (villa pass-through, memorial shopping, Stockbit withdrawals, KM 97 meals); 12 rows left Uncategorized.
 - 2026-11-24: Bogor reimbursement: 1M approved and received; unapproved 200K (e-toll 24 Nov) → Duka & Keluarga.
 - 2026-11-24: Portfolio snapshot 2026-11-24 (Indodax BTC/XEC/USDT updated, IDR entry removed); 3 Nov snapshot moved to history.
