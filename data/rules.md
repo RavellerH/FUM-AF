@@ -85,6 +85,13 @@
     "created_at": "2026-10-03T11:34:02.766589+00:00"
   },
   {
+    "id": "8df65c83-4d01-42ba-bf90-ccffad7cf57c",
+    "pattern": "SSB SETIA BUDI",
+    "category": "Food & Dining",
+    "type": null,
+    "created_at": "2026-12-03T07:06:28.046778+00:00"
+  },
+  {
     "id": "5adee9b1-15f4-4aa3-800d-6e5c4286e9dc",
     "pattern": "SSB Cab Setiabudi",
     "category": "Food & Dining",
