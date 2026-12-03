@@ -36,8 +36,9 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   SPBU Karawang 24 Nov), e-toll 450,000 (100K 23 Nov, 200K + 150K 24 Nov) = 1,200,000. Reimbursement list PDF +
   proof PNG were sent 2026-11-24; who repays is not stated yet.
 - 2026-11-23: user withdrew ~1,000,000 from Indodax ("tabungan BTC") during the Bogor trip — Mandiri got 490,277 +
-  498,560 from PT Sinar Digital Terdepan (`Investment`, neutral). Likely = the unused ~498.5K IDR deposit + ~0.5M of
-  BTC sold (confirm). Indodax 2026-11-24: BTC 0.00536239 = Rp6,060,085 (avg cost ≈Rp1.312B/BTC, −14.2%
+  498,560 from PT Sinar Digital Terdepan (`Investment`, neutral). User-confirmed 2026-12-03: the early-Nov 498.5K
+  deposit WAS used to buy BTC (DCA), then BTC was market-sold → the whole ~989K came from selling BTC (gross);
+  net of that month's DCA, the BTC savings shrank by ~490K / −0.00033207 BTC vs 28 Oct. Indodax 2026-11-24: BTC 0.00536239 = Rp6,060,085 (avg cost ≈Rp1.312B/BTC, −14.2%
   unrealized), IDR 0. Since 28 Oct: −0.00033207 BTC (−5.8%, sold for the trip) while the BTC price fell −24.8%
   (1.504B → 1.130B IDR); of the −2.50M value drop, −2.00M is price and −0.50M is units sold. Portfolio snapshot
   2026-11-24 updates Indodax only (other values carried from 3 Nov).
