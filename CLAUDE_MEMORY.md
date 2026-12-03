@@ -29,6 +29,9 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   i.e. roughly break-even over that period (TMPO gains ≈ offset SINI's further fall). In the December statement this
   878K will arrive via the user's BCA → tag `Investment`.
 - 2026-12-03: December salary NOT yet received (Nov came 3 Nov, Oct 6 Oct). Cash ≈ Mandiri ~735K (30 Nov) + 878K.
+- 2026-12-03: The SINI proceeds were NOT put into HYPE (Stockbit cash went to living costs). User now plans to buy HYPE
+  when the December salary arrives. At BTC ~$56K (~Rp5.4M held) and HYPE ~$64 (undated quote), 1.722 HYPE ≈ Rp2.0M →
+  ~27% of BTC+HYPE; gap to 30% ≈ Rp0.3M. Advised: December budget and a 7–10 day buffer first, then HYPE ≤ ~300K.
   User: Mandiri balance 1,000,000 on 3 Dec (after the 878K came in). Weekly groceries usually 320–370K
   (Sep–Nov). Plan given for the week: groceries ≤350K, ~600K for fuel/meals/buffer, no eating out.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
