@@ -29,6 +29,8 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   i.e. roughly break-even over that period (TMPO gains ≈ offset SINI's further fall). In the December statement this
   878K will arrive via the user's BCA → tag `Investment`.
 - 2026-12-03: December salary NOT yet received (Nov came 3 Nov, Oct 6 Oct). Cash ≈ Mandiri ~735K (30 Nov) + 878K.
+  User: Mandiri balance 1,000,000 on 3 Dec (after the 878K came in). Weekly groceries usually 320–370K
+  (Sep–Nov). Plan given for the week: groceries ≤350K, ~600K for fuel/meals/buffer, no eating out.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
   lodging 350,000 (DP 50K 22 Nov + 300K 23 Nov via Flip; Flip fees 720), fuel 400,000 (SPBU Purwakarta 23 Nov,
   SPBU Karawang 24 Nov), e-toll 450,000 (100K 23 Nov, 200K + 150K 24 Nov) = 1,200,000. Reimbursement list PDF +
