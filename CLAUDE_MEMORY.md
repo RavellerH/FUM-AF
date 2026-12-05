@@ -35,6 +35,9 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - 2026-12-05: user deposited 500,000 to Indodax for BTC (DCA). Salary arrival not confirmed at that moment (asked).
   Mandiri was ~1M on 3 Dec before the weekly groceries. Advised: if salary not in yet, keep it as IDR at Indodax
   (or buy and do NOT sell) — November's buy-then-market-sell cost fees.
+  User confirmed 2026-12-05: December salary (6M, Bu Nina/LGU) HAS arrived (by ~5 Dec). Salary dates: 1 Sep,
+  6 Oct, 3 Nov, ~5 Dec. The 500K BTC DCA used December's surplus → no more HYPE/BTC buys this month; aim for
+  December spending ≤ ~5M to start a cash buffer.
   User: Mandiri balance 1,000,000 on 3 Dec (after the 878K came in). Weekly groceries usually 320–370K
   (Sep–Nov). Plan given for the week: groceries ≤350K, ~600K for fuel/meals/buffer, no eating out.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
