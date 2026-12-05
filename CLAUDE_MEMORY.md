@@ -32,6 +32,9 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - 2026-12-03: The SINI proceeds were NOT put into HYPE (Stockbit cash went to living costs). User now plans to buy HYPE
   when the December salary arrives. At BTC ~$56K (~Rp5.4M held) and HYPE ~$64 (undated quote), 1.722 HYPE ≈ Rp2.0M →
   ~27% of BTC+HYPE; gap to 30% ≈ Rp0.3M. Advised: December budget and a 7–10 day buffer first, then HYPE ≤ ~300K.
+- 2026-12-05: user deposited 500,000 to Indodax for BTC (DCA). Salary arrival not confirmed at that moment (asked).
+  Mandiri was ~1M on 3 Dec before the weekly groceries. Advised: if salary not in yet, keep it as IDR at Indodax
+  (or buy and do NOT sell) — November's buy-then-market-sell cost fees.
   User: Mandiri balance 1,000,000 on 3 Dec (after the 878K came in). Weekly groceries usually 320–370K
   (Sep–Nov). Plan given for the week: groceries ≤350K, ~600K for fuel/meals/buffer, no eating out.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
