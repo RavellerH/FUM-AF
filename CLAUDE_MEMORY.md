@@ -38,6 +38,11 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   User confirmed 2026-12-05: December salary (6M, Bu Nina/LGU) HAS arrived (by ~5 Dec). Salary dates: 1 Sep,
   6 Oct, 3 Nov, ~5 Dec. The 500K BTC DCA used December's surplus → no more HYPE/BTC buys this month; aim for
   December spending ≤ ~5M to start a cash buffer.
+- 2026-12-05 market: BTC crashed to ~$44.2K (4 Dec close $45.5K, from $58.9K on 2 Dec; −65% from ATH; below average
+  holder cost $52.3K; CryptoWatch posture WAIT, LTH selling at a loss, vol index 104). HYPE ~$59–62 (ATH $97.94; Fidelity
+  S-1 for an HYPE fund; ~$578M Dec unlock flagged). User's BTC avg cost ≈Rp1.31B vs ~Rp0.80B now (−39%). With the
+  5 Dec 500K BTC buy, HYPE ≈28% of BTC+HYPE (gap to 30% ≈Rp0.15M). User asked about re-entering HYPE; advised
+  waiting / at most a small buy from what's left after the December budget + buffer.
   User: Mandiri balance 1,000,000 on 3 Dec (after the 878K came in). Weekly groceries usually 320–370K
   (Sep–Nov). Plan given for the week: groceries ≤350K, ~600K for fuel/meals/buffer, no eating out.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
