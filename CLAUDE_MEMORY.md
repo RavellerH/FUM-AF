@@ -188,6 +188,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 | 2026-09 | reviewed 2026-10-03; lock once the open questions below are answered |
 | 2026-10 | 1–28 Oct imported and reviewed with the user on 2026-10-29 (4 tiny rows left: M.Amud Royal Jaya ×2, Midtrans 20K, 6A6V Pancawarna). When the full statement arrives, import it to a temp copy and carry categories over by matching date+amount+description — don't `--force` over reviewed rows |
 | 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 13 small rows still Uncategorized. Lock once answered |
+| 2026-12 | 1–14 Dec imported 2026-12-15 (closing 4,747,401); 9 rows Uncategorized (Tokopedia WD 2,216,320 in, Flip 900,351 no note, WijayaPay ×3, Kedai Store ×2, Flip 94,351, Duitku 39K). Merge the full statement later by date+amount+description |
 
 ## Open questions (ask, then move the answer above and delete the line)
 - 2026-11-24: Bogor-trip reimbursement APPROVED ONLY 1,000,000 of 1,200,000 (rows debited 1,200,720 incl. Flip fees).
@@ -208,6 +209,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Tech debt: `src/` hardcodes "Hyperliquid" labels (Investment, Analysis) — derive from portfolio data.
 
 ## Decision log (newest first, one line each)
+- 2026-12-15: Dec 1–14 imported. Guessed from precedent: Xendit 85181 506,000 = Indodax deposit → Investment; RS Mata Cicendo Paviliun 323,100 repaid same day by Aulia → Reimbursable/Reimbursement; Flip "kabel nanti di reimb" 860,351 ↔ Nina 860,000 (14 Dec) → Reimbursable/Reimbursement; Fadlurrahman 200K in/out "kas Lab" → Reimbursement/Reimbursable.
 - 2026-12-03: Stockbit emptied; portfolio snapshot 2026-12-03 (stocks removed), 24 Nov snapshot moved to history.
 - 2026-12-03: Full November statement merged (carry-over by date+amount+description worked: 145/145 matched). Rule SSB SETIA BUDI → Food & Dining.
 - 2026-11-24: Nov answers applied (villa pass-through, memorial shopping, Stockbit withdrawals, KM 97 meals); 12 rows left Uncategorized.
