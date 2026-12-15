@@ -30,11 +30,22 @@ function deserialize<T>(content: string): T {
   return JSON.parse(m[1]) as T;
 }
 
-// Read a file from the public repo — no PAT needed.
-// No custom headers: raw.githubusercontent.com rejects CORS preflights; the
-// timestamp query param is sufficient for cache-busting.
+function storedPat(): string {
+  return typeof localStorage !== 'undefined' ? localStorage.getItem('gh_pat') ?? '' : '';
+}
+
+// Read a file. With a stored PAT it goes through the Contents API, which works for a
+// private repo; without one it falls back to raw.githubusercontent.com (public repo only).
+// The raw fallback sends no custom headers: raw.githubusercontent.com rejects CORS
+// preflights; the timestamp query param is sufficient for cache-busting.
 export async function ghGet<T>(path: string): Promise<T | null> {
-  const r = await fetch(`${RAW}/${path}?_=${Date.now()}`);
+  const pat = storedPat();
+  const r = pat
+    ? await fetch(`${API}/repos/${OWNER}/${REPO}/contents/${DIR}/${path}?ref=${BRANCH}`, {
+        headers: { Authorization: `token ${pat}`, Accept: 'application/vnd.github.raw+json' },
+        cache: 'no-store',
+      })
+    : await fetch(`${RAW}/${path}?_=${Date.now()}`);
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`GitHub read error ${r.status} on ${path}`);
   return deserialize<T>(await r.text());
@@ -65,12 +76,12 @@ export async function ghPut(pat: string, path: string, data: unknown): Promise<v
 // List a directory. Uses the stored PAT when available (5 000 req/hr) and falls
 // back to unauthenticated (60 req/hr) — avoids rate-limit "failed to fetch" errors.
 export async function ghList(path: string): Promise<string[]> {
-  const pat = typeof localStorage !== 'undefined' ? localStorage.getItem('gh_pat') ?? '' : '';
+  const pat = storedPat();
   const headers: Record<string, string> = { Accept: 'application/vnd.github.v3+json' };
   if (pat) headers.Authorization = `token ${pat}`;
   // Pin the branch: the Contents API otherwise uses the repo's default branch,
   // which is not guaranteed to be the one the app reads from.
-  const r = await fetch(`${API}/repos/${OWNER}/${REPO}/contents/${DIR}/${path}?ref=${BRANCH}`, { headers });
+  const r = await fetch(`${API}/repos/${OWNER}/${REPO}/contents/${DIR}/${path}?ref=${BRANCH}`, { headers, cache: 'no-store' });
   if (r.status === 404) return [];
   if (!r.ok) throw new Error(`GitHub list error ${r.status} on ${path}`);
   const items = await r.json() as Array<{ name: string }>;

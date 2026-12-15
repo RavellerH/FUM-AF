@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useAuth } from '../../hooks/useAuth';
 
-export function PatSetting() {
+export function PatSetting({ onSaved }: { onSaved?: () => void } = {}) {
   const { pat, hasPat, savePat, clearPat } = useAuth();
   const [input, setInput] = useState('');
   const [saving, setSaving] = useState(false);
@@ -18,6 +18,7 @@ export function PatSetting() {
       await savePat(input.trim());
       setInput('');
       setSaved(true);
+      onSaved?.();
       setTimeout(() => setSaved(false), 3000);
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Failed to save token');
@@ -30,8 +31,7 @@ export function PatSetting() {
     <div>
       <h2 className="mb-1 text-sm font-semibold text-slate-700">GitHub Token</h2>
       <p className="mb-4 text-xs text-slate-500">
-        Required for writing data (uploading statements, editing transactions, updating categories).
-        Reading is always available without a token.
+        Required to read and write data — the data repo can be private. Stored only in this browser.
       </p>
 
       {hasPat && (
