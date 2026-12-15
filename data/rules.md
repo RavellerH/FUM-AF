@@ -134,6 +134,34 @@
     "created_at": "2026-10-03T11:34:02.766589+00:00"
   },
   {
+    "id": "5349ecf0-55da-4150-8919-fcfe4d402f34",
+    "pattern": "Kedai Store",
+    "category": "Investment",
+    "type": null,
+    "created_at": "2026-12-15T05:11:44.019106+00:00"
+  },
+  {
+    "id": "4d7ee8bd-a057-40f7-94f9-b1fd6240e0c4",
+    "pattern": "Wijaya Sentra Digital",
+    "category": "Investment",
+    "type": null,
+    "created_at": "2026-12-15T05:11:44.019106+00:00"
+  },
+  {
+    "id": "06c5fc7c-3332-47e1-b776-6817041b5a44",
+    "pattern": "WijayaPay",
+    "category": "Investment",
+    "type": null,
+    "created_at": "2026-12-15T05:11:44.019106+00:00"
+  },
+  {
+    "id": "b9c1768d-2b6a-4780-8de0-c36bf57ef0f2",
+    "pattern": "Wijaya Pay",
+    "category": "Investment",
+    "type": null,
+    "created_at": "2026-12-15T05:11:44.019106+00:00"
+  },
+  {
     "id": "78847531-0b64-4be2-95b7-10691f1e3ad2",
     "pattern": "Xendit 87909",
     "category": "Investment",

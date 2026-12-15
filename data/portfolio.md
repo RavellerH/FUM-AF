@@ -1,29 +1,9 @@
 ---json
 {
-  "stocks": [
-    {
-      "symbol": "SINI",
-      "lots": 2,
-      "value_idr": 1600000
-    },
-    {
-      "symbol": "TMPO",
-      "lots": 34,
-      "value_idr": 795600
-    },
-    {
-      "symbol": "DEWA",
-      "lots": 2,
-      "value_idr": 44400
-    }
-  ],
-  "stocks_pnl_idr": -850862,
-  "stocks_pnl_pct": -25.55,
-  "stocks_sectors": {
-    "Industri": 65.57,
-    "Barang Konsumen Non-Primer": 32.61,
-    "Energi": 1.82
-  },
+  "stocks": [],
+  "stocks_pnl_idr": 0,
+  "stocks_pnl_pct": 0,
+  "stocks_sectors": {},
   "crypto_trading": {
     "platform": "Hyperliquid",
     "total_equity_usd": 0,
@@ -96,14 +76,10 @@
   ],
   "savings": [
     {
-      "name": "Stockbit RDN (cash)",
-      "value_idr": 39223
-    },
-    {
       "name": "Deviota Jejaring Instrumen",
       "value_idr": 0
     }
   ],
-  "updated_at": "2026-11-24"
+  "updated_at": "2026-12-03"
 }
 ---

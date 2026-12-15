@@ -21,14 +21,38 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Nov 2026: Flip 860,325 (16 Nov) = villa dues paid from Maman's 1,000,000 (15 Nov) → both `Third-Party Transfer`; the
   ~139,675 left over is the user's (not counted as income — the rows can't be split). ShopeePay 350K (22 Nov) =
   shopping for the 40-day memorial → `Duka & Keluarga`. "MANDIRI LESTARI SENTOS…" = meals at rest area KM 97 (rule added).
-- 2026-11-24: user is exiting Indonesian stocks; only TMPO is left (and may turn negative).
+- 2026-12-03: Stockbit is EMPTY (total 0) — all Indonesian stocks sold and cash withdrawn (TMPO/DEWA final
+  sale prices unknown; ask if a full-year stock P&L is needed). Portfolio snapshot 2026-12-03: no stocks, no RDN
+  cash; crypto values carried from 24 Nov.
+  Final Stockbit withdrawal 878,000 on 2026-12-03 (taken because the December salary from Bu Nina/LGU had not
+  arrived). Since 3 Nov: Stockbit equity 2,479,223 → total withdrawn ≈2,461,000 (267.5K + 1,198K + 117.5K + 878K),
+  i.e. roughly break-even over that period (TMPO gains ≈ offset SINI's further fall). In the December statement this
+  878K will arrive via the user's BCA → tag `Investment`.
+- 2026-12-03: December salary NOT yet received (Nov came 3 Nov, Oct 6 Oct). Cash ≈ Mandiri ~735K (30 Nov) + 878K.
+- 2026-12-03: The SINI proceeds were NOT put into HYPE (Stockbit cash went to living costs). User now plans to buy HYPE
+  when the December salary arrives. At BTC ~$56K (~Rp5.4M held) and HYPE ~$64 (undated quote), 1.722 HYPE ≈ Rp2.0M →
+  ~27% of BTC+HYPE; gap to 30% ≈ Rp0.3M. Advised: December budget and a 7–10 day buffer first, then HYPE ≤ ~300K.
+- 2026-12-05: user deposited 500,000 to Indodax for BTC (DCA). Salary arrival not confirmed at that moment (asked).
+  Mandiri was ~1M on 3 Dec before the weekly groceries. Advised: if salary not in yet, keep it as IDR at Indodax
+  (or buy and do NOT sell) — November's buy-then-market-sell cost fees.
+  User confirmed 2026-12-05: December salary (6M, Bu Nina/LGU) HAS arrived (by ~5 Dec). Salary dates: 1 Sep,
+  6 Oct, 3 Nov, ~5 Dec. The 500K BTC DCA used December's surplus → no more HYPE/BTC buys this month; aim for
+  December spending ≤ ~5M to start a cash buffer.
+- 2026-12-05 market: BTC crashed to ~$44.2K (4 Dec close $45.5K, from $58.9K on 2 Dec; −65% from ATH; below average
+  holder cost $52.3K; CryptoWatch posture WAIT, LTH selling at a loss, vol index 104). HYPE ~$59–62 (ATH $97.94; Fidelity
+  S-1 for an HYPE fund; ~$578M Dec unlock flagged). User's BTC avg cost ≈Rp1.31B vs ~Rp0.80B now (−39%). With the
+  5 Dec 500K BTC buy, HYPE ≈28% of BTC+HYPE (gap to 30% ≈Rp0.15M). User asked about re-entering HYPE; advised
+  waiting / at most a small buy from what's left after the December budget + buffer.
+  User: Mandiri balance 1,000,000 on 3 Dec (after the 878K came in). Weekly groceries usually 320–370K
+  (Sep–Nov). Plan given for the week: groceries ≤350K, ~600K for fuel/meals/buffer, no eating out.
 - Nov 2026 Bogor trip (22–24 Nov, 40-day memorial of the mother-in-law) → `Reimbursable` (user is claiming it):
   lodging 350,000 (DP 50K 22 Nov + 300K 23 Nov via Flip; Flip fees 720), fuel 400,000 (SPBU Purwakarta 23 Nov,
   SPBU Karawang 24 Nov), e-toll 450,000 (100K 23 Nov, 200K + 150K 24 Nov) = 1,200,000. Reimbursement list PDF +
   proof PNG were sent 2026-11-24; who repays is not stated yet.
 - 2026-11-23: user withdrew ~1,000,000 from Indodax ("tabungan BTC") during the Bogor trip — Mandiri got 490,277 +
-  498,560 from PT Sinar Digital Terdepan (`Investment`, neutral). Likely = the unused ~498.5K IDR deposit + ~0.5M of
-  BTC sold (confirm). Indodax 2026-11-24: BTC 0.00536239 = Rp6,060,085 (avg cost ≈Rp1.312B/BTC, −14.2%
+  498,560 from PT Sinar Digital Terdepan (`Investment`, neutral). User-confirmed 2026-12-03: the early-Nov 498.5K
+  deposit WAS used to buy BTC (DCA), then BTC was market-sold → the whole ~989K came from selling BTC (gross);
+  net of that month's DCA, the BTC savings shrank by ~490K / −0.00033207 BTC vs 28 Oct. Indodax 2026-11-24: BTC 0.00536239 = Rp6,060,085 (avg cost ≈Rp1.312B/BTC, −14.2%
   unrealized), IDR 0. Since 28 Oct: −0.00033207 BTC (−5.8%, sold for the trip) while the BTC price fell −24.8%
   (1.504B → 1.130B IDR); of the −2.50M value drop, −2.00M is price and −0.50M is units sold. Portfolio snapshot
   2026-11-24 updates Indodax only (other values carried from 3 Nov).
@@ -41,6 +65,11 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   Education, Lab / "by pass dari Bu nina" → Reimbursable, Air Almandzar → Home Maintenance).
 - Danatopup ~388–400K on the 2nd–3rd = Claude subscription, always repaid by Aulia →
   `Reimbursable`. Other Danatopup amounts follow the rule (Utilities).
+- WijayaPay / Wijaya Sentra Digital / Kedai Store = crypto top-up kiosks (fiat → web3 on-ramp), user-confirmed
+  2026-12-15 (rules added). Uncategorized Sep/Nov ones moved to `Investment`; Aug/Oct ones are still `Household`
+  (locked/reviewed — ask before changing). Dec 2026: 570K topped up and lost in a leveraged crypto trade
+  (liquidated) — the money is gone even though `Investment` keeps it out of the Expense KPI.
+- Telkomsel Postpaid (MyTelkomsel "Postpaid In…") ~285,825 = home internet since Dec 2026 (was Xendit 88908).
 - Xendit 88908 = IndiHome internet. SSB / Soto SSB = Soto Sedap Boyolali. TAUFIQ SUMPENO = obat herbal.
 - GNHK CELL: Sep 2026 100K was bensin (Transport); other months vary — ask.
 - BPJS Kesehatan unpaid since Jul 2026 **by choice** (money goes to direct doctor visits,
@@ -163,7 +192,8 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 | 2026-08 | locked (2026-10-03) |
 | 2026-09 | reviewed 2026-10-03; lock once the open questions below are answered |
 | 2026-10 | 1–28 Oct imported and reviewed with the user on 2026-10-29 (4 tiny rows left: M.Amud Royal Jaya ×2, Midtrans 20K, 6A6V Pancawarna). When the full statement arrives, import it to a temp copy and carry categories over by matching date+amount+description — don't `--force` over reviewed rows |
-| 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 13 small rows still Uncategorized. Lock once answered |
+| 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 10 small rows still Uncategorized (Wijaya ×3 → Investment on 2026-12-15). Lock once answered |
+| 2026-12 | 1–14 Dec imported 2026-12-15 (closing 4,747,401), all rows categorized with the user. Merge the full statement later by date+amount+description |
 
 ## Open questions (ask, then move the answer above and delete the line)
 - 2026-11-24: Bogor-trip reimbursement APPROVED ONLY 1,000,000 of 1,200,000 (rows debited 1,200,720 incl. Flip fees).
@@ -175,7 +205,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   ShopeePay/GoPay); big bills due Oct–Dec (rent — Apr 25M was recorded as titipan, who pays and
   when next?, Innova tax/service, classes); can father help with Innova fuel; what the ~850K/month
   cash withdrawals are for; OK to pause BTC DCA; which assets may be sold and minimum balance.
-- Sep 2026 Uncategorized: WijayaPay ×5 (345K; in Jan/Feb/Jul WijayaPay was `Investment` — maybe Stockbit/crypto top-ups?), Flip without note ×3 (161K), GoPay Customer
+- Sep 2026 Uncategorized: Flip without note ×3 (161K), GoPay Customer
   081322808849 ×2 (120K), Midtrans 95K (by pass dari Salma?), Finpay 76K, IDM QRIS LIVIN 33K,
   M.Amud Royal Jaya 10K.
 - Aug 2026: ShopeePay ×6 are `Third-Party Transfer` (hidden from KPI) — titipan or own spending?
@@ -184,6 +214,10 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Tech debt: `src/` hardcodes "Hyperliquid" labels (Investment, Analysis) — derive from portfolio data.
 
 ## Decision log (newest first, one line each)
+- 2026-12-15: User: Tokopedia WD 2,216,320 (14 Dec) = `Side Income`; Flip 900,351 (14 Dec) = repaying the wife's money spent
+  on the mother-in-law's funeral → `Duka & Keluarga`; Flip 94,351 + Duitku 39K → `Household`.
+- 2026-12-15: Dec 1–14 imported. Guessed from precedent: Xendit 85181 506,000 = Indodax deposit → Investment; RS Mata Cicendo Paviliun 323,100 repaid same day by Aulia → Reimbursable/Reimbursement; Flip "kabel nanti di reimb" 860,351 ↔ Nina 860,000 (14 Dec) → Reimbursable/Reimbursement; Fadlurrahman 200K in/out "kas Lab" → Reimbursement/Reimbursable.
+- 2026-12-03: Stockbit emptied; portfolio snapshot 2026-12-03 (stocks removed), 24 Nov snapshot moved to history.
 - 2026-12-03: Full November statement merged (carry-over by date+amount+description worked: 145/145 matched). Rule SSB SETIA BUDI → Food & Dining.
 - 2026-11-24: Nov answers applied (villa pass-through, memorial shopping, Stockbit withdrawals, KM 97 meals); 12 rows left Uncategorized.
 - 2026-11-24: Bogor reimbursement: 1M approved and received; unapproved 200K (e-toll 24 Nov) → Duka & Keluarga.
