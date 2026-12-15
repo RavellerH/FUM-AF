@@ -65,6 +65,11 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   Education, Lab / "by pass dari Bu nina" → Reimbursable, Air Almandzar → Home Maintenance).
 - Danatopup ~388–400K on the 2nd–3rd = Claude subscription, always repaid by Aulia →
   `Reimbursable`. Other Danatopup amounts follow the rule (Utilities).
+- WijayaPay / Wijaya Sentra Digital / Kedai Store = crypto top-up kiosks (fiat → web3 on-ramp), user-confirmed
+  2026-12-15 (rules added). Uncategorized Sep/Nov ones moved to `Investment`; Aug/Oct ones are still `Household`
+  (locked/reviewed — ask before changing). Dec 2026: 570K topped up and lost in a leveraged crypto trade
+  (liquidated) — the money is gone even though `Investment` keeps it out of the Expense KPI.
+- Telkomsel Postpaid (MyTelkomsel "Postpaid In…") ~285,825 = home internet since Dec 2026 (was Xendit 88908).
 - Xendit 88908 = IndiHome internet. SSB / Soto SSB = Soto Sedap Boyolali. TAUFIQ SUMPENO = obat herbal.
 - GNHK CELL: Sep 2026 100K was bensin (Transport); other months vary — ask.
 - BPJS Kesehatan unpaid since Jul 2026 **by choice** (money goes to direct doctor visits,
@@ -187,8 +192,8 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 | 2026-08 | locked (2026-10-03) |
 | 2026-09 | reviewed 2026-10-03; lock once the open questions below are answered |
 | 2026-10 | 1–28 Oct imported and reviewed with the user on 2026-10-29 (4 tiny rows left: M.Amud Royal Jaya ×2, Midtrans 20K, 6A6V Pancawarna). When the full statement arrives, import it to a temp copy and carry categories over by matching date+amount+description — don't `--force` over reviewed rows |
-| 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 13 small rows still Uncategorized. Lock once answered |
-| 2026-12 | 1–14 Dec imported 2026-12-15 (closing 4,747,401); 9 rows Uncategorized (Tokopedia WD 2,216,320 in, Flip 900,351 no note, WijayaPay ×3, Kedai Store ×2, Flip 94,351, Duitku 39K). Merge the full statement later by date+amount+description |
+| 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 10 small rows still Uncategorized (Wijaya ×3 → Investment on 2026-12-15). Lock once answered |
+| 2026-12 | 1–14 Dec imported 2026-12-15 (closing 4,747,401), all rows categorized with the user. Merge the full statement later by date+amount+description |
 
 ## Open questions (ask, then move the answer above and delete the line)
 - 2026-11-24: Bogor-trip reimbursement APPROVED ONLY 1,000,000 of 1,200,000 (rows debited 1,200,720 incl. Flip fees).
@@ -200,7 +205,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
   ShopeePay/GoPay); big bills due Oct–Dec (rent — Apr 25M was recorded as titipan, who pays and
   when next?, Innova tax/service, classes); can father help with Innova fuel; what the ~850K/month
   cash withdrawals are for; OK to pause BTC DCA; which assets may be sold and minimum balance.
-- Sep 2026 Uncategorized: WijayaPay ×5 (345K; in Jan/Feb/Jul WijayaPay was `Investment` — maybe Stockbit/crypto top-ups?), Flip without note ×3 (161K), GoPay Customer
+- Sep 2026 Uncategorized: Flip without note ×3 (161K), GoPay Customer
   081322808849 ×2 (120K), Midtrans 95K (by pass dari Salma?), Finpay 76K, IDM QRIS LIVIN 33K,
   M.Amud Royal Jaya 10K.
 - Aug 2026: ShopeePay ×6 are `Third-Party Transfer` (hidden from KPI) — titipan or own spending?
@@ -209,6 +214,8 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Tech debt: `src/` hardcodes "Hyperliquid" labels (Investment, Analysis) — derive from portfolio data.
 
 ## Decision log (newest first, one line each)
+- 2026-12-15: User: Tokopedia WD 2,216,320 (14 Dec) = `Side Income`; Flip 900,351 (14 Dec) = repaying the wife's money spent
+  on the mother-in-law's funeral → `Duka & Keluarga`; Flip 94,351 + Duitku 39K → `Household`.
 - 2026-12-15: Dec 1–14 imported. Guessed from precedent: Xendit 85181 506,000 = Indodax deposit → Investment; RS Mata Cicendo Paviliun 323,100 repaid same day by Aulia → Reimbursable/Reimbursement; Flip "kabel nanti di reimb" 860,351 ↔ Nina 860,000 (14 Dec) → Reimbursable/Reimbursement; Fadlurrahman 200K in/out "kas Lab" → Reimbursement/Reimbursable.
 - 2026-12-03: Stockbit emptied; portfolio snapshot 2026-12-03 (stocks removed), 24 Nov snapshot moved to history.
 - 2026-12-03: Full November statement merged (carry-over by date+amount+description worked: 145/145 matched). Rule SSB SETIA BUDI → Food & Dining.
