@@ -193,9 +193,11 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 | 2026-09 | reviewed 2026-10-03; lock once the open questions below are answered |
 | 2026-10 | 1–28 Oct imported and reviewed with the user on 2026-10-29 (4 tiny rows left: M.Amud Royal Jaya ×2, Midtrans 20K, 6A6V Pancawarna). When the full statement arrives, import it to a temp copy and carry categories over by matching date+amount+description — don't `--force` over reviewed rows |
 | 2026-11 | full statement (1–30 Nov) imported 2026-12-03; all 145 reviewed rows carried over by date+amount+description, 27 new rows categorized; 10 small rows still Uncategorized (Wijaya ×3 → Investment on 2026-12-15). Lock once answered |
-| 2026-12 | 1–14 Dec imported 2026-12-15 (closing 4,747,401), all rows categorized with the user. Merge the full statement later by date+amount+description |
+| 2026-12 | full statement (1–31 Dec) imported 2027-01-01 (closing 916,975); all 77 reviewed rows carried over, 7 rows still Uncategorized (667K). Lock once answered |
 
 ## Open questions (ask, then move the answer above and delete the line)
+- Dec 2026 Uncategorized: INDOKIDS EVENT 299,900, IKANINBANDUNG 160,500 (fish shop or restaurant?), GoPay Customer 50K ×2
+  (…586473, …808849), Shopee unusual VAs 42,688 and 34,000, Utama mandiri 30K.
 - 2026-11-24: Bogor-trip reimbursement APPROVED ONLY 1,000,000 of 1,200,000 (rows debited 1,200,720 incl. Flip fees).
   Not itemised by the approver → the 24 Nov 12:59 e-toll top-up 200,000 moved to `Duka & Keluarga`; the other trip
   rows stay `Reimbursable` (1,000,720; the 720 Flip fees will stay as a tiny unmatched gap). The 1M was RECEIVED after
@@ -214,6 +216,7 @@ category rules live in `data/rules.md`, accounting rules in `CLAUDE.md`, totals 
 - Tech debt: `src/` hardcodes "Hyperliquid" labels (Investment, Analysis) — derive from portfolio data.
 
 ## Decision log (newest first, one line each)
+- 2027-01-01: Full December merged (77/77 carried over). From precedent: RSIA Limijati 357,286 ↔ Aulia "kavi dokter" (18 Dec) → Reimbursable/Reimbursement; barber → Services. Repo default branch is now `main`; repo still public.
 - 2026-12-15: User: Tokopedia WD 2,216,320 (14 Dec) = `Side Income`; Flip 900,351 (14 Dec) = repaying the wife's money spent
   on the mother-in-law's funeral → `Duka & Keluarga`; Flip 94,351 + Duitku 39K → `Household`.
 - 2026-12-15: Dec 1–14 imported. Guessed from precedent: Xendit 85181 506,000 = Indodax deposit → Investment; RS Mata Cicendo Paviliun 323,100 repaid same day by Aulia → Reimbursable/Reimbursement; Flip "kabel nanti di reimb" 860,351 ↔ Nina 860,000 (14 Dec) → Reimbursable/Reimbursement; Fadlurrahman 200K in/out "kas Lab" → Reimbursement/Reimbursable.
