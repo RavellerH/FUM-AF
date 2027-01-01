@@ -3,7 +3,7 @@
 Single-user personal finance tracker (Mandiri account). React 19 + TypeScript + Vite +
 Tailwind + Recharts, deployed to GitHub Pages on every push to `main` (HashRouter, base `/FUM-AF/`).
 
-**Data lives in this repo** as `---json` fenced files, read via raw.githubusercontent.com and
+**Data lives in this repo** as `---json` fenced files, read via the GitHub Contents API with the user's PAT (works for a private repo) and
 written by the app through the GitHub API with the user's PAT:
 `data/transactions/YYYY-MM.md`, `data/categories.md`, `data/rules.md`, `data/portfolio.md`
 (+ `data/portfolio_history/`). Gemini parses PDF uploads in the app. Supabase is legacy

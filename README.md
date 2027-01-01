@@ -54,19 +54,17 @@ A personal finance web app for importing, categorizing, and analyzing Indonesian
 
 ```bash
 npm install
-cp .env.local.example .env.local
-# fill in your keys
 npm run dev
 ```
 
-**Required environment variables:**
-`VITE_GEMINI_API_KEY` (see `.env.local.example`).
+No build-time secrets. In the app, Settings takes a GitHub token (classic, `repo` scope — needed
+to read the data, which works with a private repo) and a Gemini API key; both stay in the browser.
 
 ---
 
 ## Deployment
 
-Pushes to `main` automatically deploy to GitHub Pages via GitHub Actions. The workflow builds the Vite app and publishes `./dist` using `peaceiris/actions-gh-pages`. Secret required: `VITE_GEMINI_API_KEY`.
+Pushes to `main` automatically deploy to GitHub Pages via GitHub Actions. The workflow builds the Vite app and publishes `./dist` using `peaceiris/actions-gh-pages`. No secrets are needed; never put API keys in `VITE_*` variables — they end up in the public bundle.
 
 ---
 

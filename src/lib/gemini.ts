@@ -2,7 +2,15 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 import * as XLSX from 'xlsx';
 import type { ParsedTransaction } from '../types';
 
-const gemini = new GoogleGenerativeAI(import.meta.env.VITE_GEMINI_API_KEY as string);
+export const GEMINI_KEY_STORAGE = 'gemini_key';
+
+// The key is entered in Settings and kept in this browser only — never baked into the
+// public build, where anyone could read it from the JavaScript bundle.
+function client(): GoogleGenerativeAI {
+  const key = typeof localStorage !== 'undefined' ? localStorage.getItem(GEMINI_KEY_STORAGE) ?? '' : '';
+  if (!key) throw new Error('Gemini API key missing — add it in Settings.');
+  return new GoogleGenerativeAI(key);
+}
 
 async function pdfToText(buffer: ArrayBuffer, password?: string): Promise<string> {
   const pdfjsLib = await import('pdfjs-dist');
@@ -84,7 +92,7 @@ function extractJsonArray(text: string): ParsedTransaction[] {
 const GEMINI_MODEL = 'gemini-2.5-flash';
 
 export async function parseTransactionsWithGemini(rawText: string): Promise<ParsedTransaction[]> {
-  const model = gemini.getGenerativeModel({ model: GEMINI_MODEL });
+  const model = client().getGenerativeModel({ model: GEMINI_MODEL });
   const result = await model.generateContent(buildPrompt(rawText));
   const text = result.response.text();
   return extractJsonArray(text);
@@ -141,7 +149,7 @@ Generate 5 specific financial insights about this spending data. Rules:
 
 Return only the JSON array:`.trim();
 
-  const model = gemini.getGenerativeModel({ model: GEMINI_MODEL });
+  const model = client().getGenerativeModel({ model: GEMINI_MODEL });
   const result = await model.generateContent(prompt);
   const text = result.response.text();
   const stripped = text.replace(/```(?:json)?\n?/gi, '').trim();

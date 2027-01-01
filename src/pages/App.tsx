@@ -1,5 +1,6 @@
 import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { PasswordGate } from '../components/Auth/PasswordGate';
+import { AuthGuard } from '../components/Auth/AuthGuard';
 import { Navbar } from '../components/shared/Navbar';
 import { DashboardPage } from '../components/Dashboard/DashboardPage';
 import { TransactionsPage } from '../components/Transactions/TransactionsPage';
@@ -11,6 +12,7 @@ import { SettingsPage } from '../components/Settings/SettingsPage';
 export default function App() {
   return (
     <PasswordGate>
+      <AuthGuard>
       <HashRouter>
         <div className="min-h-screen bg-slate-100 pb-20 md:pb-0">
           <Navbar />
@@ -26,6 +28,7 @@ export default function App() {
           </Routes>
         </div>
       </HashRouter>
+      </AuthGuard>
     </PasswordGate>
   );
 }
